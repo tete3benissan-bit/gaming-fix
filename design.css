@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vitrine Gaming</title>
+    <style>
+        /* Style global */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0d0d0d;
+            color: #f2f2f2;
+        }
+
+        /* En-tête */
+        header {
+            background-color: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #00ffcc;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 0 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #f2f2f2;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #00ffcc;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #00ffcc;
+            margin-bottom: 15px;
+        }
+
+        section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        section ul li {
+            background: #1a1a1a;
+            margin: 10px auto;
+            padding: 10px;
+            width: 60%;
+            border-radius: 8px;
+        }
+
+        /* Pied de page */
+        footer {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h1>🎮 Vitrine Gaming</h1>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="#nouveautes">Nouveautés</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Accueil -->
+    <section id="accueil">
+        <h2>Bienvenue dans l’univers du Gaming</h2>
+        <p>Découvrez les dernières consoles, accessoires et jeux vidéo qui feront vibrer vos sessions de jeu.</p>
+    </section>
+
+    <!-- Section Produits -->
+    <section id="produits">
+        <h2>Nos Produits</h2>
+        <ul>
+            <li>Consoles nouvelle génération</li>
+            <li>PC Gamer haute performance</li>
+            <li>Accessoires (claviers, souris, casques)</li>
+            <li>Jeux vidéo populaires</li>
+        </ul>
+    </section>
+
+    <!-- Section Nouveautés -->
+    <section id="nouveautes">
+        <h2>Nouveautés</h2>
+        <p>Restez à jour avec les dernières sorties et éditions limitées.</p>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email : contact@vitrinegaming.com</p>
+        <p>Téléphone : +228 90 00 00 00</p>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Vitrine Gaming - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
